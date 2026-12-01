@@ -1,0 +1,2 @@
+# daily-ai-project-2026-12-02-dynamic-retail-staffing-forecast
+An end‑to‑end web service that predicts hourly foot‑traffic for retail locations by fusing historical sales, weather, and local event data, then translates the forecast into actionable staffing recommendations. The MVP runs locally with synthetic data, offers a FastAPI forecast endpoint, and a minimal React dashboard for store managers. Build-it-yo
